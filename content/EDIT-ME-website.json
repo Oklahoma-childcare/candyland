@@ -1,0 +1,12 @@
+{
+  "heroEyebrow":"WELCOME TO CANDYLAND CONNECTION",
+  "heroHeading":"Little moments. Big magic.",
+  "heroDescription":"A friendly place to discover childcare in Kellyville, Oklahoma. Every family's questions matter, and we're happy to help you find the information you need.",
+  "aboutHeading":"Where the little things feel big",
+  "aboutText":"Choosing childcare is a meaningful decision. Explore the center's licensing information, get in touch with questions, and learn more about finding care that fits your family.",
+  "features":[
+    {"title":"A place to connect","text":"Reach out to ask about your child's needs, daily schedules and enrollment."},
+    {"title":"Information you can check","text":"Our Oklahoma childcare license is available through the state locator."},
+    {"title":"Questions are welcome","text":"Ask directly about age groups, tuition, available spaces and visits."}
+  ]
+}
